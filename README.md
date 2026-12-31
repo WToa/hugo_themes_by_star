@@ -2,51 +2,51 @@
 
 This list is automatically generated using the [Hugo Themes Site Builder](https://github.com/gohugoio/hugoThemesSiteBuilder) data.
 
-Script last run: Wed Dec 30 05:00:01 PM UTC 2026
+Script last run: Thu Dec 31 05:00:01 PM UTC 2026
 
 | Repository | Stars |
 |------------|-------|
-| [adityatelange/hugo-PaperMod](https://github.com/adityatelange/hugo-PaperMod) | 14100 |
+| [adityatelange/hugo-PaperMod](https://github.com/adityatelange/hugo-PaperMod) | 14099 |
 | [HugoBlox/hugo-blox-builder](https://github.com/HugoBlox/hugo-blox-builder) | 9834 |
-| [CaiJimmy/hugo-theme-stack](https://github.com/CaiJimmy/hugo-theme-stack) | 6490 |
+| [CaiJimmy/hugo-theme-stack](https://github.com/CaiJimmy/hugo-theme-stack) | 6489 |
 | [alex-shpak/hugo-book](https://github.com/alex-shpak/hugo-book) | 4119 |
 | [dillonzq/LoveIt](https://github.com/dillonzq/LoveIt) | 3867 |
 | [luizdepra/hugo-coder](https://github.com/luizdepra/hugo-coder) | 3124 |
 | [google/docsy](https://github.com/google/docsy) | 2974 |
 | [nunocoracao/blowfish](https://github.com/nunocoracao/blowfish) | 2973 |
-| [panr/hugo-theme-terminal](https://github.com/panr/hugo-theme-terminal) | 2850 |
+| [panr/hugo-theme-terminal](https://github.com/panr/hugo-theme-terminal) | 2851 |
 | [imfing/hextra](https://github.com/imfing/hextra) | 2455 |
 | [nanxiaobei/hugo-paper](https://github.com/nanxiaobei/hugo-paper) | 2409 |
 | [gethyas/doks](https://github.com/gethyas/doks) | 2367 |
-| [olOwOlo/hugo-theme-even](https://github.com/olOwOlo/hugo-theme-even) | 2089 |
+| [olOwOlo/hugo-theme-even](https://github.com/olOwOlo/hugo-theme-even) | 2088 |
 | [jpanther/congo](https://github.com/jpanther/congo) | 1662 |
 | [zeon-studio/hugoplate](https://github.com/zeon-studio/hugoplate) | 1596 |
-| [rhazdon/hugo-theme-hello-friend-ng](https://github.com/rhazdon/hugo-theme-hello-friend-ng) | 1553 |
+| [rhazdon/hugo-theme-hello-friend-ng](https://github.com/rhazdon/hugo-theme-hello-friend-ng) | 1552 |
 | [janraasch/hugo-bearblog](https://github.com/janraasch/hugo-bearblog) | 1546 |
 | [athul/archie](https://github.com/athul/archie) | 1446 |
 | [gohugo-ananke/ananke](https://github.com/gohugo-ananke/ananke) | 1397 |
 | [hugo-toha/toha](https://github.com/hugo-toha/toha) | 1248 |
 | [halogenica/beautifulhugo](https://github.com/halogenica/beautifulhugo) | 1240 |
 | [hugo-fixit/FixIt](https://github.com/hugo-fixit/FixIt) | 1125 |
-| [gurusabarish/hugo-profile](https://github.com/gurusabarish/hugo-profile) | 1096 |
+| [gurusabarish/hugo-profile](https://github.com/gurusabarish/hugo-profile) | 1097 |
 | [reuixiy/hugo-theme-meme](https://github.com/reuixiy/hugo-theme-meme) | 1063 |
 | [Vimux/mainroad](https://github.com/Vimux/mainroad) | 1048 |
 | [yihui/hugo-xmin](https://github.com/yihui/hugo-xmin) | 986 |
-| [xianmin/hugo-theme-jane](https://github.com/xianmin/hugo-theme-jane) | 972 |
-| [HEIGE-PCloud/DoIt](https://github.com/HEIGE-PCloud/DoIt) | 954 |
+| [xianmin/hugo-theme-jane](https://github.com/xianmin/hugo-theme-jane) | 971 |
+| [HEIGE-PCloud/DoIt](https://github.com/HEIGE-PCloud/DoIt) | 957 |
 | [kakawait/hugo-tranquilpeak-theme](https://github.com/kakawait/hugo-tranquilpeak-theme) | 940 |
 | [devcows/hugo-universal-theme](https://github.com/devcows/hugo-universal-theme) | 929 |
 | [zhaohuabing/hugo-theme-cleanwhite](https://github.com/zhaohuabing/hugo-theme-cleanwhite) | 826 |
 | [hugo-sid/hugo-blog-awesome](https://github.com/hugo-sid/hugo-blog-awesome) | 816 |
 | [nodejh/hugo-theme-cactus-plus](https://github.com/nodejh/hugo-theme-cactus-plus) | 795 |
 | [bep/docuapi](https://github.com/bep/docuapi) | 784 |
-| [nicokaiser/hugo-theme-gallery](https://github.com/nicokaiser/hugo-theme-gallery) | 766 |
+| [nicokaiser/hugo-theme-gallery](https://github.com/nicokaiser/hugo-theme-gallery) | 767 |
 | [MeiK2333/github-style](https://github.com/MeiK2333/github-style) | 750 |
 | [lxndrblz/anatole](https://github.com/lxndrblz/anatole) | 747 |
 | [joshed-io/reveal-hugo](https://github.com/joshed-io/reveal-hugo) | 745 |
 | [zzossig/hugo-theme-zzo](https://github.com/zzossig/hugo-theme-zzo) | 739 |
-| [victoriadrake/hugo-theme-introduction](https://github.com/victoriadrake/hugo-theme-introduction) | 723 |
-| [colinwilson/lotusdocs](https://github.com/colinwilson/lotusdocs) | 701 |
+| [victoriadrake/hugo-theme-introduction](https://github.com/victoriadrake/hugo-theme-introduction) | 722 |
+| [colinwilson/lotusdocs](https://github.com/colinwilson/lotusdocs) | 700 |
 | [StefMa/hugo-fresh](https://github.com/StefMa/hugo-fresh) | 686 |
 | [mrmierzejewski/hugo-theme-console](https://github.com/mrmierzejewski/hugo-theme-console) | 677 |
 | [AmazingRise/hugo-theme-diary](https://github.com/AmazingRise/hugo-theme-diary) | 669 |
@@ -81,7 +81,7 @@ Script last run: Wed Dec 30 05:00:01 PM UTC 2026
 | [frjo/hugo-theme-zen](https://github.com/frjo/hugo-theme-zen) | 357 |
 | [cntrump/hugo-notepadium](https://github.com/cntrump/hugo-notepadium) | 344 |
 | [zjedi/hugo-scroll](https://github.com/zjedi/hugo-scroll) | 340 |
-| [onweru/compose](https://github.com/onweru/compose) | 340 |
+| [onweru/compose](https://github.com/onweru/compose) | 339 |
 | [jakewies/hugo-theme-codex](https://github.com/jakewies/hugo-theme-codex) | 336 |
 | [clente/hugo-bearcub](https://github.com/clente/hugo-bearcub) | 333 |
 | [onweru/newsroom](https://github.com/onweru/newsroom) | 331 |
@@ -96,7 +96,7 @@ Script last run: Wed Dec 30 05:00:01 PM UTC 2026
 | [ribice/kiss](https://github.com/ribice/kiss) | 302 |
 | [jpescador/hugo-future-imperfect](https://github.com/jpescador/hugo-future-imperfect) | 302 |
 | [hugo-next/hugo-theme-next](https://github.com/hugo-next/hugo-theme-next) | 302 |
-| [apvarun/digital-garden-hugo-theme](https://github.com/apvarun/digital-garden-hugo-theme) | 300 |
+| [apvarun/digital-garden-hugo-theme](https://github.com/apvarun/digital-garden-hugo-theme) | 301 |
 | [zerostaticthemes/hugo-winston-theme](https://github.com/zerostaticthemes/hugo-winston-theme) | 299 |
 | [Ice-Hazymoon/hugo-theme-luna](https://github.com/Ice-Hazymoon/hugo-theme-luna) | 299 |
 | [colorchestra/smol](https://github.com/colorchestra/smol) | 293 |
@@ -288,6 +288,7 @@ Script last run: Wed Dec 30 05:00:01 PM UTC 2026
 | [manid2/hugo-xterm](https://github.com/manid2/hugo-xterm) | 52 |
 | [jsnjack/kraiklyn](https://github.com/jsnjack/kraiklyn) | 52 |
 | [huyb1991/hugo-lamp](https://github.com/huyb1991/hugo-lamp) | 52 |
+| [DejavuMoe/hugo-theme-icy](https://github.com/DejavuMoe/hugo-theme-icy) | 52 |
 | [CyrusYip/hugo-theme-yue](https://github.com/CyrusYip/hugo-theme-yue) | 52 |
 | [xioyito/NewBee](https://github.com/xioyito/NewBee) | 51 |
 | [natarajmb/charaka-hugo-theme](https://github.com/natarajmb/charaka-hugo-theme) | 50 |
@@ -296,7 +297,6 @@ Script last run: Wed Dec 30 05:00:01 PM UTC 2026
 | [chollinger93/ink-free](https://github.com/chollinger93/ink-free) | 50 |
 | [runningstream/hugograyscale](https://github.com/runningstream/hugograyscale) | 49 |
 | [eshlox/simplicity](https://github.com/eshlox/simplicity) | 49 |
-| [DejavuMoe/hugo-theme-icy](https://github.com/DejavuMoe/hugo-theme-icy) | 49 |
 | [cssandstuff/hugo-theme-winning](https://github.com/cssandstuff/hugo-theme-winning) | 49 |
 | [achary/engimo](https://github.com/achary/engimo) | 49 |
 | [half-duplex/hugo-arcana](https://github.com/half-duplex/hugo-arcana) | 48 |
@@ -451,12 +451,12 @@ Script last run: Wed Dec 30 05:00:01 PM UTC 2026
 | [lasseborly/anybodyhome](https://github.com/lasseborly/anybodyhome) | 15 |
 | [jkkNl/somestyleplease](https://github.com/jkkNl/somestyleplease) | 15 |
 | [Enerhim/enervoid-theme](https://github.com/Enerhim/enervoid-theme) | 15 |
-| [avron/gruvhugo](https://gitlab.com/avron/gruvhugo) | 15 |
 | [2-REC/hugo-myportfolio-theme](https://github.com/2-REC/hugo-myportfolio-theme) | 15 |
 | [wthouse/scanlines](https://github.com/wthouse/scanlines) | 14 |
 | [pravin/hugo-theme-prav](https://github.com/pravin/hugo-theme-prav) | 14 |
 | [jota-ele-ene/just-me](https://github.com/jota-ele-ene/just-me) | 14 |
 | [gonnux/hugo-apps-theme](https://github.com/gonnux/hugo-apps-theme) | 14 |
+| [avron/gruvhugo](https://gitlab.com/avron/gruvhugo) | 14 |
 | [yogirk/explore](https://github.com/yogirk/explore) | 13 |
 | [VVelox/hugo-dusky-neon-potato](https://github.com/VVelox/hugo-dusky-neon-potato) | 13 |
 | [toryanderson/hugo-icarus](https://gitlab.com/toryanderson/hugo-icarus) | 13 |
@@ -465,6 +465,7 @@ Script last run: Wed Dec 30 05:00:01 PM UTC 2026
 | [cx48/NightFolio](https://github.com/cx48/NightFolio) | 13 |
 | [binbinsh/hugo-trainsh](https://github.com/binbinsh/hugo-trainsh) | 13 |
 | [rhnvrm/bodhi](https://github.com/rhnvrm/bodhi) | 12 |
+| [mrizkimaulidan/lugas](https://github.com/mrizkimaulidan/lugas) | 12 |
 | [kritoke/darksimplicity](https://github.com/kritoke/darksimplicity) | 12 |
 | [gundamew/hugo-bingo](https://github.com/gundamew/hugo-bingo) | 12 |
 | [geschke/hugo-tikva](https://github.com/geschke/hugo-tikva) | 12 |
@@ -476,7 +477,6 @@ Script last run: Wed Dec 30 05:00:01 PM UTC 2026
 | [that-daniel/nuno](https://github.com/that-daniel/nuno) | 11 |
 | [sergiobarriel/tophat-theme](https://github.com/sergiobarriel/tophat-theme) | 11 |
 | [riglegit/rewired](https://github.com/riglegit/rewired) | 11 |
-| [mrizkimaulidan/lugas](https://github.com/mrizkimaulidan/lugas) | 11 |
 | [hdcdstr8fwd/foundation-theme](https://github.com/hdcdstr8fwd/foundation-theme) | 11 |
 | [cdeck3r/OneDly-Theme](https://github.com/cdeck3r/OneDly-Theme) | 11 |
 | [carlosplanchon/hugo-theme-swiss-operator](https://github.com/carlosplanchon/hugo-theme-swiss-operator) | 11 |
